@@ -1,6 +1,4 @@
-## Alexssandro da Silva Oliveira - Acadêmico de Estatística
-
-Análise de Dados
+## Alexssandro da Silva Oliveira - Estatístico e Analista de Dados
 
 <p align="left">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/r/r-original.svg" width="45px" style="padding-right: 30px;" alt="R" title="R" />
